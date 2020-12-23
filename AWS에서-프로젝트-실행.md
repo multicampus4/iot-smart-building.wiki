@@ -1,4 +1,4 @@
-#  AWS EC2 접속하기 (Windows)
+#  AWS EC2 접속 (Windows)
 
 ## 1. putty 설치
 
